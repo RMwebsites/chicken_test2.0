@@ -92,7 +92,6 @@ h2{font-size:clamp(2.7rem,5.4vw,5.4rem)}
 .founders p.big{font-size:clamp(1.12rem,1.4vw,1.35rem);line-height:1.5}
 .founders p.big b{color:var(--gold);font-weight:700}
 .founders p.body{margin-top:14px;color:var(--soft)}
-.founders .actions{margin-top:26px}
 
 /* chef standards: a divider, not a second hero */
 .standards{background:var(--amber);color:#000;padding:clamp(30px,2.8vw,44px) 0}
