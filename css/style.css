@@ -262,7 +262,7 @@ h2{font-size:clamp(2.7rem,5.4vw,5.4rem)}
   .card{padding:24px 24px 0}
   .card h3{min-height:0;font-size:3rem}
   .ftr-grid{grid-template-columns:1fr 1fr}
-  .flock .wrap{grid-template-columns:1fr}
+  .flock .wrap{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:860px){
   :root{--hdr:64px}
@@ -290,6 +290,8 @@ h2{font-size:clamp(2.7rem,5.4vw,5.4rem)}
   .items{grid-template-columns:1fr}
 }
 @media (max-width:620px){
+  .flock .btn{padding:0 18px;font-size:clamp(.92rem,4.4vw,1.2rem)}
+  .flock h2{font-size:clamp(2.7rem,14.4vw,4rem)}
   .cards{grid-template-columns:1fr;gap:12px}
   .card{display:grid;grid-template-columns:minmax(0,1fr) 47%;column-gap:0;padding:20px 0 20px 20px;min-height:250px;align-items:start}
   .card-top{grid-column:1;justify-content:flex-start;gap:14px;align-items:center}
