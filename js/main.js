@@ -95,6 +95,7 @@
       if (today && now < m(today[0])) label = T.opens + T.today + T.at + today[0];
       else for (var i = 1; i < 8; i++) { var n = H[(di + i) % 7]; if (n) { label = T.opens + T.days[(di + i) % 7] + T.at + n[0]; break; } }
     }
+    d.querySelectorAll('.hours tr[data-day="' + di + '"]').forEach(function (tr) { tr.classList.add('today'); });
     d.querySelectorAll('[data-status]').forEach(function (el) {
       el.classList.toggle('open', open); el.querySelector('span').textContent = label;
     });
